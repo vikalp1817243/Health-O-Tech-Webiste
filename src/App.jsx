@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import HomePage from './pages/Home';
 import ScrollToTop from './components/ScrollToTop';
 import InteractiveDotGrid from './components/ui/InteractiveDotGrid';
+import ChatbotWidget from './components/chatbot/ChatbotWidget';
 
 const TeamPage = lazy(() => import('./pages/Team'));
 const FacultyPage = lazy(() => import('./pages/Faculty'));
@@ -192,6 +193,7 @@ export default function App() {
           <Footer />
         </div>
         <ScrollToTop />
+        <ChatbotWidget />
       </div>
     </BrowserRouter>
   );

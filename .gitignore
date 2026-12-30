@@ -43,7 +43,7 @@ Thumbs.db
 
 # Demo data & helper generation scripts
 demo_sheets/
-scripts/
+/scripts/
 
 # Retained sections temporarily excluded
 src/components/home/AffiliationsSection.jsx
@@ -65,4 +65,13 @@ src/components/home/MilestonesOption2.jsx
 src/components/home/MilestonesOption3.jsx
 src/components/home/MilestonesOption5.jsx
 src/components/home/MilestonesOption6.jsx
+
+# Hybrid AI Chatbot runtime artifacts & secrets
+chatbot/.venv/
+chatbot/.env
+chatbot/storage/*.index
+chatbot/storage/*.json
+chatbot/storage/*.tmp
+chatbot/**/__pycache__/
+*.pyc
 

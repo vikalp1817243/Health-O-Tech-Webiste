@@ -1,0 +1,95 @@
+[
+  {
+    "id": "faq-what-is-hot",
+    "category": "Mission & Identity",
+    "question": "What is Health-O-Tech?",
+    "alternate_questions": [
+      "What is HOT club?",
+      "Tell me about Health-O-Tech",
+      "What does Health-O-Tech stand for?",
+      "What makes Health-O-Tech unique?"
+    ],
+    "answer": "**Health-O-Tech (HOT)** is the official student-led **Health Informatics Club** at **VIT Bhopal University**. We bring together students across computer science, AI, biotechnology, and health sciences to explore where biology meets technology — building health-tech prototypes, exploring clinical AI and analytics, hosting hackathons like **Hack4Health** and **GenesisX**, and running campus wellness drives like **Run Riot** and medical checkup camps."
+  },
+  {
+    "id": "faq-join-eligibility",
+    "category": "Eligibility & Joining",
+    "question": "Do I need prior biology or medical experience to join?",
+    "alternate_questions": [
+      "Can non-biology students join?",
+      "Is a medical background required?",
+      "Do I need to be from biotech to join Health-O-Tech?",
+      "Who can join HOT?",
+      "Are there any prerequisites to join?"
+    ],
+    "answer": "Not at all! Healthcare technology needs computer science engineers, IoT/hardware builders, UI/UX designers, content writers, social media managers, anchors, PR/outreach leads, and event organizers. Zero prior biology or medical background is required — we offer peer mentorship so members can pick up biomedical concepts from the ground up."
+  },
+  {
+    "id": "faq-how-to-join",
+    "category": "Eligibility & Joining",
+    "question": "How can I join Health-O-Tech?",
+    "alternate_questions": [
+      "How do I become a member?",
+      "When does recruitment happen?",
+      "How to register for Health-O-Tech club?",
+      "How can I apply to join?"
+    ],
+    "answer": "Member recruitments are announced at the start of academic semesters on our official Instagram (**@healthtech_vitb**) and internal campus channels. You can also send a membership inquiry directly through the **Health & Wellness Inquiry Desk** on the home page (`/#join`) or email **healthotech@vitbhopal.ac.in**."
+  },
+  {
+    "id": "faq-departments",
+    "category": "Club Structure",
+    "question": "What are the teams or departments in Health-O-Tech?",
+    "alternate_questions": [
+      "Which departments does the club have?",
+      "List all teams in HOT",
+      "What is the club hierarchy?"
+    ],
+    "answer": "Health-O-Tech is structured under an **Executive Directorate** (President, Vice-President, General Secretary) and **7 core departments**:\n- Technical Team\n- Anchoring Team\n- Social Media Team\n- Event Management Team\n- Content Team\n- Design Team\n- PR and Outreach Team\n\nYou can explore both the department Cards view and Tree hierarchy diagram on the `/team` page."
+  },
+  {
+    "id": "faq-contact",
+    "category": "Contact & Socials",
+    "question": "How can I contact Health-O-Tech?",
+    "alternate_questions": [
+      "What is Health-O-Tech's email?",
+      "Where is the club located?",
+      "What is your Instagram handle?",
+      "Share Health-O-Tech social media links"
+    ],
+    "answer": "You can reach **Health-O-Tech (VIT Bhopal University)** via:\n- **Email:** healthotech@vitbhopal.ac.in\n- **Instagram:** [@healthtech_vitb](https://www.instagram.com/healthtech_vitb/)\n- **LinkedIn:** [Health-O-Tech on LinkedIn](https://www.linkedin.com/company/healthotech/)\n- **Address:** VIT Bhopal University, Bhopal-Indore Highway, Kothrikalan, Sehore, Madhya Pradesh – 466114\n- **Inquiry Desk:** Scroll to the **#join** section on the home page to send a pre-filled Gmail or email inquiry."
+  },
+  {
+    "id": "faq-research-patents",
+    "category": "Research & Patents",
+    "question": "Can members publish research papers and file patents?",
+    "alternate_questions": [
+      "Does the club help with IEEE papers?",
+      "Can I do research in Health-O-Tech?",
+      "Are patents supported by the club?"
+    ],
+    "answer": "Yes! As noted in our website FAQ, our research vertical actively guides students in preparing academic papers for **IEEE conferences**, working with clinical datasets, and drafting provisional patent applications for assistive healthcare devices and biomedical algorithms."
+  },
+  {
+    "id": "faq-submit-project",
+    "category": "Projects",
+    "question": "How can I submit a project to the website showcase?",
+    "alternate_questions": [
+      "How do I add my project to Health-O-Tech?",
+      "Can I feature my health-tech project?",
+      "Where do I submit a technical build?"
+    ],
+    "answer": "Visit the **Technical Projects** page (`/projects`) and click **Submit a Project**, or go straight to `/?subject=project-submission#join`. That opens the Inquiry Desk pre-selected for *Project Submission / Technical Showcase*, which prepares a pre-filled email to **healthotech@vitbhopal.ac.in**."
+  },
+  {
+    "id": "faq-alumni-update",
+    "category": "Club Structure",
+    "question": "How do alumni update their team info or graduation status?",
+    "alternate_questions": [
+      "Update my alumni status",
+      "I am a former member and want to update my details",
+      "How to update team spreadsheet info?"
+    ],
+    "answer": "Open the **Health & Wellness Inquiry Desk** on the home page (`/#join`) and choose **Alumni Status & Team Data Update** as the subject. Extra fields appear for your **Graduation Year / Batch** and **Current Role / Organization**, and submitting generates a pre-filled email to **healthotech@vitbhopal.ac.in**."
+  }
+]

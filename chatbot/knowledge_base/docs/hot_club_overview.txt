@@ -1,0 +1,19 @@
+Health-O-Tech (HOT) — Student Orientation & Knowledge Base Guide
+VIT Bhopal University | Bhopal-Indore Highway, Kothrikalan, Sehore, MP - 466114
+
+Official Contacts
+- Club Email: healthotech@vitbhopal.ac.in
+- Instagram: https://www.instagram.com/healthtech_vitb/ (@healthtech_vitb)
+- LinkedIn: https://www.linkedin.com/company/healthotech/
+
+Overview
+Health-O-Tech (HOT) is VIT Bhopal University's student-led Health Informatics Club. Its motto is "Where Biology Meets Technology." The club bridges computing, artificial intelligence, biomedical engineering, and public health awareness through hackathons, ideathons, speaker conclaves, medical camps, and annual fitness marathons.
+
+How to Use This Chatbot
+This Hybrid AI Assistant combines:
+1. Static FAQ matching for quick answers to common club questions (joining, contact info, departments, eligibility).
+2. Retrieval-Augmented Generation (RAG) powered by Sentence Transformers (all-MiniLM-L6-v2), FAISS vector search, and a local Ollama LLM for detailed questions about events, milestones, domains, faculty coordinators, technical projects, and uploaded documents.
+3. Document upload support for PDF, TXT, and DOCX files right inside the Docs tab of the chat widget.
+
+Privacy Note
+Only public club information, official university contact channels, official faculty profiles, and documents you explicitly upload are stored in this local knowledge base. No paid external APIs are used.

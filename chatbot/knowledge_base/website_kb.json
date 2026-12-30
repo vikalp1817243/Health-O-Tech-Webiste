@@ -1,0 +1,188 @@
+{
+  "club": "Health-O-Tech (HOT) — VIT Bhopal University",
+  "entry_count": 26,
+  "entries": [
+    {
+      "id": "about-identity",
+      "title": "About Health-O-Tech (Identity & Mission)",
+      "category": "Club Info",
+      "source": "src/components/home/AboutSection.jsx",
+      "content": "Health-O-Tech (HOT) is the official student-led Health Informatics club at VIT Bhopal University. Tagline: 'Where Biology Meets Technology'. Mission: Pioneering digital therapeutics, AI-driven diagnostics, and biomedical systems by bridging computer science with medical informatics to solve real-world healthcare challenges.\n\nWho We Are: Students across computing, artificial intelligence, biotechnology, and health sciences collaborating on healthcare and wellness challenges.\n\nWhy It Was Established: Healthcare innovation rarely happens in isolation. HOT bridges classroom theory and practical impact — giving students a space to build health-tech prototypes, explore clinical AI and analytics, engage with doctors and researchers, and champion public health awareness through marathons, seminars, medical camps, and hackathons.\n\nWhen It Was Established: Actively hosting documented campus-wide initiatives at VIT Bhopal University since early 2023, growing from awareness drives like World Health Day and National Doctor's Day into flagship speaker sessions, AdVITya technical competitions, GenAI healthcare hackathons, and annual fitness marathons."
+    },
+    {
+      "id": "contact-headquarters",
+      "title": "Contact Information & Social Channels",
+      "category": "Contact",
+      "source": "src/components/Footer.jsx",
+      "content": "Organization: Health-O-Tech Club (Health Informatics Club)\nInstitution: VIT Bhopal University\nCampus Address: Bhopal-Indore Highway, Kothrikalan, Sehore, Madhya Pradesh – 466114\nOfficial Email: healthotech@vitbhopal.ac.in\nInstagram: https://www.instagram.com/healthtech_vitb/ (@healthtech_vitb)\nLinkedIn: https://www.linkedin.com/company/healthotech/\n\nInquiry Desk Subject Categories (at /#join): Club Information & Membership, Project Submission / Technical Showcase, Project Query & Technical Collaboration, Event Related Query, Research Related Query, Faculty & Academic Mentorship, Alumni Status & Team Data Update, General Club Inquiry, Recruitment & Team Expansion. The inquiry form prepares pre-filled Gmail (AccountChooser) or mailto: links addressed to healthotech@vitbhopal.ac.in."
+    },
+    {
+      "id": "core-domains-overview",
+      "title": "Core Domains We Explore (Overview)",
+      "category": "Domains",
+      "source": "src/components/home/DomainsSection.jsx",
+      "content": "Health-O-Tech explores 6 Core Domains aligned with real club initiatives:\n\n1. Generative AI & Health Analytics — Clinical ML & Data Visualization. Building generative AI solutions, predictive healthcare models, and Python data-visualization pipelines — championed through hackathons like Hack4Health and GenesisX. Key tags: GenAI, Healthcare Analytics, Python, Model Optimization.\n\n2. Public Health & Wellness Drives — Preventive Care & Fitness Initiatives. Organizing campus-wide marathons, medical check-up camps, and hospital collaborations — from Run Riot and World Health Day runs to National Doctor's Day camps. Key tags: Run Riot, Health Camps, CardioQuest, Preventive Care.\n\n3. Mental Health & Disease Awareness — Empathy-Driven Community Outreach. Bridging medical facts with human stories through expert seminars and interactive campaigns like REVIVE (World Mental Health Day) and The Wall of Hope (World Cancer Day). Key tags: REVIVE, Cancer Awareness, JNCHRC, Counseling.\n\n4. Health Informatics & Bio-Systems — Clinical Knowledge & Bio-Telemetry. Exploring electronic health systems, physiological data interpretation, and biomedical problem-solving across academic tracks and competitions like Cardiathon. Key tags: Health Informatics, BHI Track, Clinical Data, Bio-Signals.\n\n5. MedTech Hackathons & Ideathons — Rapid Prototyping & Problem Solving. Hosting competitive 24-hour coding sprints, healthcare ideathons, and multi-round analytical challenges including AdVITya's GenesisX, Tech Siege, and CardioQuest. Key tags: Hack4Health, GenesisX, Tech Siege, Ideathons.\n\n6. Industry & Startup Conclaves — Leadership, Mentorship & Ecosystem. Connecting students with health-tech founders, clinicians, and tech educators — featuring flagship sessions like PULSE 1.0 and Shark Tank India's DigiQure. Key tags: PULSE 1.0, DigiQure, Hospital Panels, Career Guidance."
+    },
+    {
+      "id": "event-run-riot-26",
+      "title": "Event: RUN RIOT '26 (April 2026)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: RUN RIOT '26 — The Annual Fitness Sprint & Health Awareness Marathon\nDate: April 2026\nLocation: VIT Bhopal Campus\nType: Flagship Event\nStatus: Completed\nDescription: Organized by Health-O-Tech in April 2026, Run Riot brought together enthusiastic runners across certified 5K and 10K campus tracks, blending endurance sports with digital health awareness, hydration checkpoints, and wellness assessments.\nHighlights / Metrics: Runners & Sprinters: 500+; Certified Tracks: 5K & 10K; Open Participation: Campus-Wide; Annual Edition: Flagship"
+    },
+    {
+      "id": "event-world-cancer-day-26",
+      "title": "Event: THE WALL OF HOPE '26 (5 Feb 2026)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: THE WALL OF HOPE '26 — World Cancer Day Awareness Seminar\nDate: 5 Feb 2026\nLocation: AB-02 Auditorium 2\nType: Awareness Seminar\nStatus: Media Pending\nDescription: An institutional awareness seminar organized in observance of World Cancer Day in collaboration with Jawaharlal Nehru Cancer Hospital and Research Centre (JNCHRC). The session bridged medical statistics with real-life survivor experiences, cancer-care insights, and reflective student-led discussions.\nInvited Guests & Partners: Jawaharlal Nehru Cancer Hospital & Research Centre (JNCHRC)\nHighlights / Metrics: Seminar Schedule: 2–5 PM; Auditorium 2: AB-02; Partner Hospital: JNCHRC; World Cancer Day: Feb 2026"
+    },
+    {
+      "id": "event-world-health-day-25",
+      "title": "Event: WORLD HEALTH DAY '25 (7 Apr 2025)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: WORLD HEALTH DAY '25 — Healthy Beginnings, Hopeful Futures Marathon\nDate: 7 Apr 2025\nLocation: Lab Complex Route\nType: Campus Marathon\nStatus: Media Pending\nDescription: A morning campus marathon held on World Health Day 2025 celebrating the theme \"Healthy Beginnings, Hopeful Futures.\" Students ran, jogged, and walked dedicated routes starting from the Lab Complex to champion preventive health and everyday fitness.\nHighlights / Metrics: Flag-Off Time: 6:30 AM; Dedicated Tracks: 2 Routes; Start & Finish: Lab Complex; World Health Day: Apr 2025"
+    },
+    {
+      "id": "event-hack4health-24",
+      "title": "Event: HACK4HEALTH '24 (9–10 Dec 2024)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: HACK4HEALTH '24 — 24-Hour Generative AI Healthcare Hackathon\nDate: 9–10 Dec 2024\nLocation: AB-206 (English Studio)\nType: Hackathon\nStatus: Completed\nDescription: An exciting 24-hour GenAI Tech Hackathon focused on empowering health with AI, innovating for social good, and transforming healthcare accessibility. Solo builders and student squads collaborated offline across two days at AB-206.\nHighlights / Metrics: GenAI Sprint: 24 Hrs; 9–10 Dec 2024: 2 Days; Team Size Range: 1–4; Offline Venue: AB-206"
+    },
+    {
+      "id": "event-tech-siege-24",
+      "title": "Event: TECH SIEGE '24 (23 Feb 2024)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: TECH SIEGE '24 — AdVITya '24 — Fun Tech Arena & Mystery Showdown\nDate: 23 Feb 2024\nLocation: AB-126\nType: AdVITya '24\nStatus: Completed\nDescription: Held on Day 2 of VIT Bhopal's AdVITya '24 techno-cultural fest, Tech Siege blended campus wit, strategy, and teamwork across three fast-paced rounds: VIT Feud (campus survey game show), Jenga Jam (task-based tower challenge), and a thrilling Murder Mystery finale.\nHighlights / Metrics: Registered Squads: 24 Teams; Total Participants: 72; Feud • Jenga • Mystery: 3 Rounds; Offline Arena: AB-126"
+    },
+    {
+      "id": "event-genesisx-24",
+      "title": "Event: GENESISX '24 (22 Feb 2024)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: GENESISX '24 — AdVITya '24 — Healthcare Data Analytics Hackathon\nDate: 22 Feb 2024\nLocation: AB-107\nType: AdVITya '24\nStatus: Completed\nDescription: On the opening day of AdVITya '24, Health-O-Tech hosted GenesisX — a competitive healthcare data analytics hackathon unfolding across two stages: Inception & Orientation followed by the Insight Illumination & Code Mosaic Challenge using real datasets and Python visualizations.\nHighlights / Metrics: Competing Squads: 10 Teams; Total Participants: 30; Analytics & Coding: 2 Rounds; Offline Lab: AB-107"
+    },
+    {
+      "id": "event-revive-23",
+      "title": "Event: REVIVE '23 (12 Oct 2023)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: REVIVE '23 — World Mental Health Day Seminar & Cultural Showcase\nDate: 12 Oct 2023\nLocation: VIT Bhopal Auditorium\nType: Awareness Seminar\nStatus: Completed\nDescription: Organized for World Mental Health Day, REVIVE created a supportive campus space combining an insightful keynote session on mental well-being with interactive activities including positive-thought chits, the \"Vent It All Out\" reflection wall, a stigma-awareness skit, Bollywood Connections, and a duet musical finale.\nInvited Guests & Partners: Ms. Shikha Jha — Counselling Psychologist & Researcher\nHighlights / Metrics: Registered Students: 135; Active Participants: 130; Full-Day Program: 10–4:30; Offline Mode: Auditorium"
+    },
+    {
+      "id": "event-cardioquest-23",
+      "title": "Event: CARDIOQUEST '23 (29 Sep 2023)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: CARDIOQUEST '23 — World Heart Day Technical Quiz & Ideathon\nDate: 29 Sep 2023\nLocation: AB-316\nType: Quiz & Ideathon\nStatus: Completed\nDescription: Marking World Heart Day, CardioQuest challenged student teams across three engaging rounds: CardioQuiz (23 timed MCQs), Cardiathon (a fast-paced ideathon pitching solutions to cardiovascular problem statements), and \"Name Your Heart\" (a bonus anatomy-labeling sprint).\nHighlights / Metrics: Registered Students: 167; Active Participants: 120; Quiz • Ideathon • Bonus: 3 Rounds; Offline Venue: AB-316"
+    },
+    {
+      "id": "event-pulse-1-0-23",
+      "title": "Event: PULSE 1.0 '23 (28–29 Jul 2023)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: PULSE 1.0 '23 — Flagship Keynote & Career Guidance Session\nDate: 28–29 Jul 2023\nLocation: VIT Bhopal Auditorium\nType: Flagship Session\nStatus: Completed\nDescription: PULSE 1.0 brought a packed auditorium together for an inspiring two-day flagship session featuring Mr. Varun Singla (Gate Smashers) as esteemed Chief Guest. The event opened with traditional lamp lighting, followed by an interactive career-guidance keynote, live student Q&A, club leadership transition, and stage group portraits.\nInvited Guests & Partners: Mr. Varun Singla — Gate Smashers (Chief Guest)\nHighlights / Metrics: 28–29 July 2023: 2 Days; VIT Auditorium: Full House; Career & Tech Q&A: Keynote; Archived Highlights: 28+ Pics"
+    },
+    {
+      "id": "event-national-doctors-day-23",
+      "title": "Event: DOCTOR'S DAY '23 (1 Jul 2023)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: DOCTOR'S DAY '23 — Felicitation Ceremony & Campus Medical Checkup Camp\nDate: 1 Jul 2023\nLocation: VIT Bhopal Campus\nType: Health Camp\nStatus: Completed\nDescription: To honor the dedication of medical professionals on National Doctor's Day 2023, Health-O-Tech hosted a felicitation ceremony and a campus medical checkup camp in collaboration with visiting doctors and eye-care specialists from partner hospitals in the region.\nInvited Guests & Partners: JK Hospital Team, Apple Hospital Team, Shree Ji Eye Hospital Team\nHighlights / Metrics: Invited Medical Teams: 3 Hospitals; Camp & Felicitation: 2–4 PM; Campus Health Drive: Free Checkup; Doctor's Day: Jul 2023"
+    },
+    {
+      "id": "event-world-health-day-23",
+      "title": "Event: WORLD HEALTH DAY '23 (7 Apr 2023)",
+      "category": "Events",
+      "source": "src/lib/eventsData.js",
+      "content": "Event: WORLD HEALTH DAY '23 — Charity Marathon Run & DigiQure Speaker Session\nDate: 7 Apr 2023\nLocation: Auditorium & Campus Route\nType: Awareness & Run\nStatus: Completed\nDescription: One of Health-O-Tech's earliest documented campus milestones, World Health Day 2023 paired a morning cancer-charity fundraiser marathon with an Auditorium keynote & felicitation session featuring the founder of Bhopal-based health-tech startup DigiQure (Shark Tank India Season 2), honoring campus healthcare workers.\nInvited Guests & Partners: Founder of DigiQure (Shark Tank India Season 2)\nHighlights / Metrics: Marathon & Speaker: 2 Events; Cancer Hospital Cause: Charity Run; Guest of Honour: DigiQure; World Health Day: Apr 2023"
+    },
+    {
+      "id": "milestones-timeline",
+      "title": "Club Journey & Milestones Timeline (2023–2026)",
+      "category": "Milestones",
+      "source": "src/components/home/MilestonesSection.jsx",
+      "content": "Health-O-Tech Club Journey & Milestones (chronological):\n- Origin: Club Founded at VIT Bhopal University as the Health Informatics Club.\n- Apr 2023: World Health Day 2023 — Charity marathon for cancer hospital + DigiQure (Shark Tank India S2) speaker session.\n- Jul 2023: National Doctor's Day 2023 — Medical checkup camp & felicitation with JK Hospital, Apple Hospital, and Shree Ji Eye Hospital.\n- Jul 2023: PULSE 1.0 ft. Gate Smashers — 2-day auditorium flagship keynote with Mr. Varun Singla.\n- Sep 2023: CardioQuest (World Heart Day) — 3-round quiz & ideathon at AB-316 (167 registered, 120 active participants).\n- Oct 2023: REVIVE (World Mental Health Day) — Full-day wellness seminar with Ms. Shikha Jha (135 registered, 130 active participants).\n- Feb 2024: AdVITya '24 double-header — GenesisX analytics hackathon (10 teams, 30 participants) and Tech Siege arena (24 teams, 72 participants).\n- Dec 2024: Hack4Health 2024 — 24-hour Generative AI healthcare hackathon at AB-206.\n- Apr 2025: World Health Day Marathon 2025 — 'Healthy Beginnings, Hopeful Futures' morning campus marathon from Lab Complex.\n- Feb 2026: The Wall of Hope — World Cancer Day seminar with Jawaharlal Nehru Cancer Hospital & Research Centre (JNCHRC) at AB-02 Auditorium 2.\n- Apr 2026: Run Riot '26 — Flagship annual 5K/10K campus fitness sprint with 500+ runners."
+    },
+    {
+      "id": "faculty-dr-ashok-patel",
+      "title": "Faculty Coordinator: Dr. Ashok Patel",
+      "category": "Faculty",
+      "source": "src/lib/facultyData.js",
+      "content": "Name: Dr. Ashok Patel\nRole: Faculty Coordinator — Assistant Professor Senior\nDepartment: School of Computing Science and Engineering (SCOPE)\nInstitution: VIT Bhopal University\nOfficial Email: ashok.patel@vitbhopal.ac.in\nFocus Areas: Computer Vision, Image Processing, Pattern Recognition, Artificial Intelligence\nProfile: Dr. Ashok Kumar Patel is an Assistant Professor in the School of Computing Science and Engineering at VIT Bhopal University. He has previously served as a faculty member at C. V. Raman Global University, Bhubaneswar, and KL University, Vijayawada. He received his Ph.D. degree from the National Institute of Technology (NIT), Rourkela, M.Tech. degree from NIT Raipur, and B.E. degree from Government Engineering College (GEC), Bilaspur. His research primarily focuses on computer vision and image processing, with particular emphasis on addressing the grade estimation problem using computer vision techniques. His doctoral research involved developing computational approaches for automated grade estimation. His research work has been published in various journals and presented at national and international conferences. Dr. Patel is actively associated with professional organizations and is a member of the Association for Computing Machinery (ACM), the Indian Unit for Pattern Recognition and Artificial Intelligence (IUPRAI), and the Institution of Engineers (India) (IEI). His academic and research interests include computer vision, image processing, pattern recognition, and artificial intelligence, with an emphasis on developing intelligent and automated solutions to real-world problems."
+    },
+    {
+      "id": "faculty-dr-abha-trivedi",
+      "title": "Faculty Coordinator: Dr. Abha Trivedi",
+      "category": "Faculty",
+      "source": "src/lib/facultyData.js",
+      "content": "Name: Dr. Abha Trivedi\nRole: Faculty Coordinator — Assistant Professor Senior\nDepartment: School of Computing Science, Engineering and Artificial Intelligence (SCAI)\nInstitution: VIT Bhopal University\nOfficial Email: abhatrivedi2021@vitbhopal.ac.in\nFocus Areas: Agent-Based Modeling & Simulation, Crowd Modeling, Pedestrian Behaviour, GIS\nProfile: Dr. Abha Trivedi is Program Chair of the Bachelor of Health Informatics (BHI) and Assistant Professor (Senior Grade 1) at SCAI, VIT Bhopal University. She has more than five years of experience since her Ph.D. Her main areas of expertise are Agent-Based Modeling and Simulation, GIS, pedestrian behaviour, and crowd dynamics. She holds a Ph.D. from MNNIT Prayagraj and an M.Tech. in CSE from Rajiv Gandhi University, Itanagar, where she topped her batch and received the Chancellor's Gold Medal and a Gold Medal. She also earned a B.Sc. (Hons) and an MCA from Bundelkhand University, Jhansi. Her research uses simulation and spatial technologies to study human movement and crowd safety. She works with AnyLogic, NetLogo, QGIS, and Google Earth. For Kumbh Mela 2019, she worked with the NCR Railway and Police Departments on simulation-based crowd-management projects. She has published her research in SCIE- and Scopus-indexed journals and at international conferences. In 2024 she completed the UGC MM-TTP NEP 2020 Orientation Programme with Grade A. She holds Wipro TalentNext Database Solutions Expert (2025) and NPTEL Elite (2026) certifications."
+    },
+    {
+      "id": "faculty-summary",
+      "title": "Faculty Coordinators Overview",
+      "category": "Faculty",
+      "source": "src/lib/facultyData.js",
+      "content": "Health-O-Tech's Faculty Coordinators at VIT Bhopal University are: Dr. Ashok Patel (School of Computing Science and Engineering (SCOPE)); Dr. Abha Trivedi (School of Computing Science, Engineering and Artificial Intelligence (SCAI)). Visit the /faculty page for full mentorship profiles, focus areas, and official contact emails."
+    },
+    {
+      "id": "project-pulseguard-iot",
+      "title": "Technical Project: PulseGuard IoT Telemetry Node",
+      "category": "Projects",
+      "source": "src/lib/projectsData.js",
+      "content": "Project: PulseGuard IoT Telemetry Node — Real-Time Single-Lead ECG & SpO2 Wearable Patch\nCategory: IoT & Bio-Sensors\nStatus: Live Prototype | Year: 2026\nLead Squad: Technical IoT Wing\nContributors: Embedded Systems Squad, Cloud Telemetry Team\nSummary: Wearable chest-patch biosensor streaming real-time single-lead ECG and photoplethysmogram waveforms over MQTT to a live clinical alert dashboard.\nProblem: Conventional clinical ECG monitors are bulky, tethered, and prohibitively expensive for continuous outpatient or campus-level cardiac screening.\nSolution: Engineered an ESP32-S3 node paired with an AD8232 analog front-end and digital bandpass filtering, transmitting encrypted telemetry packets over MQTT/WebSockets with automated tachycardia threshold alerts.\nTech Stack: ESP32-S3, AD8232 ECG, FreeRTOS, MQTT, React, Tailwind CSS\nMetrics: Sampling Rate: 250 Hz; Battery Life: 18 Hrs; Latency: < 80 ms\n(Listed on the /projects Technical Projects showcase page; note that repository links are currently placeholders.)"
+    },
+    {
+      "id": "project-neuroscan-glioma",
+      "title": "Technical Project: NeuroScan Glioma Segmenter",
+      "category": "Projects",
+      "source": "src/lib/projectsData.js",
+      "content": "Project: NeuroScan Glioma Segmenter — 3D Multi-Modal Brain MRI Lesion Contouring\nCategory: AI & Diagnostics\nStatus: Research Model | Year: 2025\nLead Squad: Clinical AI Vertical\nContributors: Medical Imaging Group, MLOps Sub-Team\nSummary: Hybrid Vision Transformer and 3D U-Net pipeline trained on BraTS MRI datasets for accurate sub-millimeter brain tumor segmentation.\nProblem: Manual volumetric delineation of glioma sub-regions across T1, T1ce, T2, and FLAIR MRI slices is time-consuming and prone to inter-observer variability.\nSolution: Built an end-to-end MONAI + PyTorch volumetric inference pipeline with FastAPI serving and interactive slice visualization for rapid radiological review.\nTech Stack: PyTorch, MONAI, 3D U-Net, CUDA, FastAPI, Docker\nMetrics: Dice Score: 0.89; Inference: 1.4 s/vol; Modalities: 4 MRI\n(Listed on the /projects Technical Projects showcase page; note that repository links are currently placeholders.)"
+    },
+    {
+      "id": "project-prosthetix-myoelectric",
+      "title": "Technical Project: ProsthetiX Myoelectric Hand",
+      "category": "Projects",
+      "source": "src/lib/projectsData.js",
+      "content": "Project: ProsthetiX Myoelectric Hand — EMG-Controlled Low-Cost Assistive Forearm\nCategory: Genomics & Bionics\nStatus: Patent Pending | Year: 2025\nLead Squad: Bionics & Hardware Pod\nContributors: Mechatronics Team, Signal Processing Unit\nSummary: Sub-$50 3D-printed prosthetic forearm powered by surface EMG muscle signal classification, enabling adaptive grip poses for amputees.\nProblem: Commercial myoelectric prosthetics cost thousands of dollars, making them inaccessible to the majority of patients in developing regions.\nSolution: Designed modular PLA/PETG finger linkages driven by high-torque micro-servos and a lightweight gesture classifier running on an Arduino Nano + surface EMG electrodes.\nTech Stack: Arduino Nano, Surface EMG, C++, Servo Actuators, SolidWorks CAD\nMetrics: BOM Cost: < $50; Grip Poses: 5 Modes; Response: 120 ms\n(Listed on the /projects Technical Projects showcase page; note that repository links are currently placeholders.)"
+    },
+    {
+      "id": "project-genoalign-pipeline",
+      "title": "Technical Project: GenoAlign DNA Pipeline",
+      "category": "Projects",
+      "source": "src/lib/projectsData.js",
+      "content": "Project: GenoAlign DNA Pipeline — GPU-Accelerated Sequence Alignment CLI\nCategory: Genomics & Bionics\nStatus: Open Source | Year: 2025\nLead Squad: Bioinformatics Squad\nContributors: Computational Biology Team\nSummary: High-throughput biological sequence aligner implementing vectorized Smith-Waterman and Needleman-Wunsch algorithms for genomic variant calling.\nProblem: Standard CPU-bound alignment scripts bottleneck when screening large FASTQ read batches during student bioinformatics workshops.\nSolution: Implemented parallelized Rust + OpenCL kernels with a Biopython wrapper and clean CLI reporting for rapid alignment scoring and FASTA export.\nTech Stack: Rust, Biopython, OpenCL, FASTA/FASTQ, CLI\nMetrics: Speedup: 14x; Throughput: 1.2M bp/s; License: MIT\n(Listed on the /projects Technical Projects showcase page; note that repository links are currently placeholders.)"
+    },
+    {
+      "id": "project-medtriage-fhir",
+      "title": "Technical Project: MedTriage FHIR Hub",
+      "category": "Projects",
+      "source": "src/lib/projectsData.js",
+      "content": "Project: MedTriage FHIR Hub — Interoperable Campus Clinic Triage & EHR Portal\nCategory: Health Informatics\nStatus: Live Prototype | Year: 2026\nLead Squad: Health Informatics Team\nContributors: Full-Stack Web Squad, Database Architecture\nSummary: FHIR R4-compliant electronic health record and smart triage intake system built for rapid student health checkups and event medical desks.\nProblem: Campus health camps and marathons rely on paper intake forms, causing slow triage queues and fragmented follow-up records.\nSolution: Created a structured HL7/FHIR patient resource schema backed by PostgreSQL with instant QR check-in, vitals logging, and role-based clinician views.\nTech Stack: React, FHIR R4, PostgreSQL, Supabase, Node.js, Tailwind CSS\nMetrics: Check-In: < 15 sec; Standard: HL7 FHIR; Uptime: 99.9%\n(Listed on the /projects Technical Projects showcase page; note that repository links are currently placeholders.)"
+    },
+    {
+      "id": "project-arrhythmia-edge",
+      "title": "Technical Project: CardioEdge Arrhythmia Detector",
+      "category": "Projects",
+      "source": "src/lib/projectsData.js",
+      "content": "Project: CardioEdge Arrhythmia Detector — 1st Place National MedTech Hack Winning System\nCategory: AI & Diagnostics\nStatus: Award Winner | Year: 2025\nLead Squad: MedHack Winning Squad\nContributors: Edge-AI Team, Embedded Firmware\nSummary: Quantized 1D-CNN deployed on microcontroller hardware for real-time atrial fibrillation and premature ventricular contraction screening.\nProblem: Cloud-dependent cardiac classifiers fail in low-connectivity rural clinics where immediate on-device screening is critical.\nSolution: Trained on MIT-BIH Arrhythmia recordings and quantized to INT8 via TensorFlow Lite Micro for offline, battery-powered beat classification.\nTech Stack: TensorFlow Lite, 1D-CNN, MIT-BIH, C++, ESP32\nMetrics: Accuracy: 97.4%; Model Size: 68 KB; Placement: 1st / 60+\n(Listed on the /projects Technical Projects showcase page; note that repository links are currently placeholders.)"
+    },
+    {
+      "id": "team-structure",
+      "title": "Team Leadership Architecture & Core Departments",
+      "category": "Team",
+      "source": "src/lib/teamData.js",
+      "content": "Health-O-Tech's leadership hierarchy consists of an Executive Directorate (Level 0: President, Level 1: Vice-President, Level 2: General Secretary) overseeing 7 Core Departments (each with Level 4 Lead / Vice Lead and up to 15 Level 5 Core Members):\n- Technical Team\n- Anchoring Team\n- Social Media Team\n- Event Management Team\n- Content Team\n- Design Team\n- PR and Outreach Team\n\nThe /team page offers both a department-grouped Cards view (default) and an interactive Tree hierarchy diagram, plus batch/tenure selection synced via Google Sheets (gas/TeamFolderAPI.gs). Note: When live Google Sheets sync is not configured, the website displays placeholder demo member entries, so individual student names are intentionally omitted from this knowledge base."
+    },
+    {
+      "id": "website-platform-stack",
+      "title": "Health-O-Tech Website & Club Tech Stack",
+      "category": "Technology",
+      "source": "src/components/home/FaqSection.jsx",
+      "content": "Club technical focus areas mentioned on the website FAQ include Python, PyTorch, TensorFlow, and MONAI for medical ML; C++, Arduino, FreeRTOS, and ESP32 for wearable bio-sensors; PostgreSQL and FHIR/HL7 for clinical database architectures; and React, Tailwind CSS, and React Native for health dashboards.\n\nThe Health-O-Tech website itself is built with React 19, Vite 8, React Router v7, Tailwind CSS v4, Framer Motion, and Lucide React, using a Soft Neo-Brutalist (Clinical Mint & Bio-Lavender) design theme and Google Apps Script for optional live team roster sync. Main routes: / (Home), /projects, /faculty, /team."
+    }
+  ]
+}

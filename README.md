@@ -42,12 +42,12 @@ The club's activities and student projects span six primary verticals:
 
 | Domain | Focus Area | Technologies & Tools |
 | :--- | :--- | :--- |
-| **🧠 AI & Diagnostics** | Machine learning exploration for medical imaging, dataset analysis, and clinical diagnostic assistance. | Python, PyTorch, TensorFlow, OpenCV |
-| **🩺 IoT & Bio-Sensors** | Wearable biosensor prototyping, pulse and ECG signal capture, microcontroller telemetry. | ESP32, Arduino, Biomedical Sensors, BLE |
-| **🧬 Genomics & Bio-Informatics** | Computational biology pipelines, sequence alignment algorithms, genetic data analysis. | Python, Biopython, Bioinformatics Toolkits |
-| **📊 Health Informatics** | Digital health records, clinical database systems, patient data workflows. | SQL, REST APIs, Web Technologies |
-| **🤖 Assistive Devices & Bionics** | Prototyping basic assistive mechanisms, sensor-assisted mobility aids, and ergonomic designs. | Microcontrollers, Servo Motors, 3D Modeling |
-| **🥽 Medical Simulation & Visualization** | Anatomy visualization, educational simulations, and 3D visual aids for health education. | WebGL, Web Standards, 3D Assets |
+| **🧠 Generative AI & Health Analytics** | Building generative AI solutions, predictive healthcare models, and Python data-visualization pipelines (*Hack4Health*, *GenesisX*). | GenAI, Python, Healthcare Analytics, Model Optimization |
+| **🏃 Public Health & Wellness Drives** | Campus-wide marathons, medical check-up camps, and hospital collaborations (*Run Riot*, *World Health Day*, *Doctor's Day*). | Run Riot, Health Camps, CardioQuest, Preventive Care |
+| **💜 Mental Health & Disease Awareness** | Expert seminars and empathy-driven campaigns (*REVIVE*, *The Wall of Hope* w/ JNCHRC). | REVIVE, Cancer Awareness, JNCHRC, Counseling |
+| **📊 Health Informatics & Bio-Systems** | Electronic health systems, physiological data interpretation, and biomedical challenges (*Cardiathon*). | Health Informatics, BHI Track, Clinical Data, Bio-Signals |
+| **⚡ MedTech Hackathons & Ideathons** | 24-hour coding sprints, ideathons, and analytical arenas (*Hack4Health*, *GenesisX*, *Tech Siege*, *CardioQuest*). | Hack4Health, GenesisX, Tech Siege, Ideathons |
+| **🎤 Industry & Startup Conclaves** | Connecting students with health-tech founders, clinicians, and educators (*PULSE 1.0*, *DigiQure*). | PULSE 1.0, DigiQure, Hospital Panels, Career Guidance |
 
 ---
 
@@ -57,7 +57,8 @@ The club's activities and student projects span six primary verticals:
 - **🧲 Interactive Magnetic Polka-Dot Grid**: Global HTML5 Canvas background (`InteractiveDotGrid.jsx`) that repels and color-highlights dots around the cursor while respecting `prefers-reduced-motion`.
 - **🏃 Featured Events Gallery**: Swipeable single-event carousel with card arrow controls, photo thumbnails, and a fullscreen gallery lightbox.
 - **❓ Interactive FAQ Accordion**: Clean 2-column split FAQ section with smooth Framer Motion expand/collapse transitions and a mobile-friendly bottom inquiry prompt.
-- **🎓 Faculty Coordinators Page (`/faculty`)**: Sequential showcase of the club's faculty coordinators (*Dr. Adarsh Patel* and *Dr. Abha Shrivastava*) with portraits, quotes, bios, and focus tags.
+- **🎓 Faculty Coordinators Page (`/faculty`)**: Sequential showcase of the club's faculty coordinators (*Dr. Ashok Patel* and *Dr. Abha Trivedi*) with portraits, bios, official emails, and focus tags.
+- **🤖 Hybrid AI Chatbot (`Ask AI`)**: Floating Soft Neo-Brutalist assistant powered by FastAPI + Static FAQ + two-stage Hybrid RAG (FAISS + BM25 + `ms-marco-MiniLM-L-6-v2` cross-encoder reranker) + local `google/flan-t5-small` + MMR whole-document summarizer (optional Ollama via `AI_ENGINE=ollama`), persistent chat history, inline paperclip / drag-and-drop **PDF, TXT, DOCX** uploads (with optional OCR hook), and expandable source citations. See [`chatbot/SETUP.md`](chatbot/SETUP.md).
 - **🛠️ Technical Projects Showcase (`/projects`)**: Filterable, searchable registry of club builds with summary metric cards, category pills, and a detailed Problem/Solution modal.
 - **👥 Multi-Tenure Team Architecture (`/team`)**:
   - **Cards / Tree View Toggle**: Defaults to a responsive department-grouped **Cards** view with filter pills, with a one-click switch to the Eraser-style **Tree** hierarchy diagram.
@@ -145,6 +146,13 @@ Health-O-Tech-Webiste/
 ├── .agents/                    # Agent skills & development conventions
 │   └── skills/
 │       └── health-o-tech-dev/  # Guidelines and design tokens
+├── chatbot/                    # Hybrid AI Chatbot backend (FastAPI + FAISS + Reranker + Flan-T5)
+│   ├── app/                    # API, FAQ engine, vector store, reranker, local engine, document loader
+│   ├── knowledge_base/         # Curated FAQs, extracted website_kb.json, bundled overview doc
+│   ├── scripts/                # build_kb.py, test_chatbot.py, eval_rag.py
+│   ├── Dockerfile              # CPU-friendly container with optional Tesseract OCR
+│   ├── requirements.txt        # Free, open-source Python dependencies
+│   └── SETUP.md                # Chatbot setup, evaluation, and deployment guide
 ├── gas/                        # Google Apps Script API source
 │   └── TeamFolderAPI.gs        # Multi-sheet Google Drive sync script
 ├── public/                     # Static assets (logos, video, event photos)
@@ -164,6 +172,8 @@ Health-O-Tech-Webiste/
 │   │   ├── Navbar.jsx          # Top navigation bar
 │   │   └── ScrollToTop.jsx     # Floating back-to-top button
 │   ├── lib/
+│   │   ├── chatbotApi.js       # Fetch/SSE streaming client for the Hybrid AI Chatbot backend
+│   │   ├── eventsData.js       # Chronological real club events registry (2023–2026)
 │   │   ├── facultyData.js      # Faculty coordinators registry
 │   │   ├── projectsData.js     # Technical team projects registry & category metadata
 │   │   ├── teamData.js         # Team data fetching, caching, and fallback data
